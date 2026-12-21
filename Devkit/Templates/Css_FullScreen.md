@@ -1,0 +1,4 @@
+```css
+min-height: 100vh;
+width: 100%;
+```

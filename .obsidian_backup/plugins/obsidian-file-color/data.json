@@ -1,0 +1,76 @@
+{
+  "cascadeColors": false,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "ljX1mv-EHP2LSLvHCJG3w",
+      "name": "muted brick-red",
+      "value": "#963c3c"
+    },
+    {
+      "id": "zamEhiI6K0N2JN1oKrlW3",
+      "name": "violet",
+      "value": "#a161cc"
+    },
+    {
+      "id": "OCZD-VAenRqbJ5lnJgCbX",
+      "name": "brilliant bluish-green",
+      "value": "#75e1c6"
+    },
+    {
+      "id": "KTNqUD6MGtXmGGrJFDZrY",
+      "name": "chartreuse",
+      "value": "#a1df43"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "1000 javaNotes",
+      "color": "OCZD-VAenRqbJ5lnJgCbX"
+    },
+    {
+      "path": "999 Templates",
+      "color": "KTNqUD6MGtXmGGrJFDZrY"
+    },
+    {
+      "path": "999 AmericanAccentTips",
+      "color": "zamEhiI6K0N2JN1oKrlW3"
+    },
+    {
+      "path": "Aptitude",
+      "color": "KTNqUD6MGtXmGGrJFDZrY"
+    },
+    {
+      "path": "Dairy",
+      "color": "ljX1mv-EHP2LSLvHCJG3w"
+    },
+    {
+      "path": "RajShamaniPodcasts",
+      "color": "zamEhiI6K0N2JN1oKrlW3"
+    },
+    {
+      "path": "Ideas",
+      "color": "OCZD-VAenRqbJ5lnJgCbX"
+    },
+    {
+      "path": "2026",
+      "color": "KTNqUD6MGtXmGGrJFDZrY"
+    },
+    {
+      "path": "css",
+      "color": "OCZD-VAenRqbJ5lnJgCbX"
+    },
+    {
+      "path": "linuxConfig's",
+      "color": "OCZD-VAenRqbJ5lnJgCbX"
+    },
+    {
+      "path": "Python",
+      "color": "zamEhiI6K0N2JN1oKrlW3"
+    },
+    {
+      "path": "inquisitive",
+      "color": "ljX1mv-EHP2LSLvHCJG3w"
+    }
+  ]
+}

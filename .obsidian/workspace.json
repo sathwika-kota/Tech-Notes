@@ -1,0 +1,424 @@
+{
+  "main": {
+    "id": "c7adbc1c06f91ac1",
+    "type": "split",
+    "children": [
+      {
+        "id": "05b3894d40fa9f96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4143c3bc1cbb5f6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linuxConfig's/01 commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 commands"
+            }
+          },
+          {
+            "id": "3a86ae06c94a9ba3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spanish.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spanish"
+            }
+          },
+          {
+            "id": "abd66fbfff92997e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linuxConfig's/00 Removing packages.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00 Removing packages"
+            }
+          },
+          {
+            "id": "9f6ed448c78cd0e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C++/01 Data Types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 Data Types"
+            }
+          },
+          {
+            "id": "757b1304cd6dc7f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C++/02 Variables.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02 Variables"
+            }
+          },
+          {
+            "id": "7a2baa6234138eb2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linuxConfig's/00 Linux FileSystem & colors.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00 Linux FileSystem & colors"
+            }
+          },
+          {
+            "id": "e16e251c641f0b65",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linuxConfig's/01 commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 commands"
+            }
+          },
+          {
+            "id": "22591bf778c9908a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linuxConfig's/01 commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 commands"
+            }
+          },
+          {
+            "id": "1d1824fe526b30d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C++/010 Dynamic  memory allocation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "010 Dynamic  memory allocation"
+            }
+          },
+          {
+            "id": "e34282cefedfef30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-05.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-05"
+            }
+          },
+          {
+            "id": "b4e2b88e7d34ce8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "learnCpp/09 control flow statements.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "09 control flow statements"
+            }
+          },
+          {
+            "id": "1552bce7cf899f0b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "learnCpp/00 Intro.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00 Intro"
+            }
+          }
+        ],
+        "currentTab": 10
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4a69dd9d5eb3b4cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "a58e8af50799df22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70544626c9168a75",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "85f759992c8b0067",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "022a8e75e55884d3",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Untitled 1.base",
+                "viewName": "View"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "4cfbd9c16de29e27",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "636d092cf60514ff",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 413.1734161376953
+  },
+  "right": {
+    "id": "c3155419e7e2c281",
+    "type": "split",
+    "children": [
+      {
+        "id": "8d1581c3725878ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e52e3272439b2a05",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "learnCpp/00 Intro.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "66b5864eb0fbe130",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "514819811bf6e54d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "808096bc76c408fc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "504d75b51882e7d6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "vscode-editor:Create Code File": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "b4e2b88e7d34ce8f",
+  "lastOpenFiles": [
+    "learnCpp/08 Scope , Duration ,Linkage.md",
+    "learnCpp/09 control flow statements.md",
+    "learnCpp/07.1 Bit Manipulation.md",
+    "learnCpp/07 Operators.md",
+    "learnCpp/06 Constants & Strings.md",
+    "learnCpp/05 Intro Fundamental Datatypes.md",
+    "learnCpp/04 Debugging C++ programs.md",
+    "learnCpp/03 Functions & Files.md",
+    "learnCpp/01 Basics.md",
+    "learnCpp/00 Intro.md",
+    "learnCpp/01 keywords.canvas",
+    "keywords.png",
+    "000000000 SampleNotes.md",
+    "C++/010 Dynamic  memory allocation.md",
+    "C++/00 Installation on Linux.md",
+    "Excalidraw/Drawing 2026-12-05 15.19.54.excalidraw.md",
+    "Untitled",
+    "2026-12-05.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "C++/011 Variable assignment & Intialization.md",
+    "learnCpp",
+    "C++/02 Data Types.md",
+    "C++/09 Pointer & reference.md",
+    "C++/08 class.md",
+    "C++/07 Functions.md",
+    "C++/06 loops.md",
+    "C++/05 control Flow statements.md",
+    "C++/04 I-O.md",
+    "C++/03 Operators.md",
+    "C++/02 Variables.md",
+    "C++/002  Intro.md",
+    "Untitled.base",
+    "C++",
+    "HFT",
+    "1000 javaNotes/images/PackageConflict.png",
+    "1000 javaNotes/images/BitwiseOperators.png",
+    "1000 javaNotes/images/AnotherPackage.png",
+    "1000 javaNotes/images/Accessingclass.png",
+    "1000 javaNotes/images/2darray.png",
+    "SpringBoot/images/sbrunning.png",
+    "SpringBoot/images/springbootRESTAPI4.png",
+    "SpringBoot/images/springbootRESTAPI3.png",
+    "SpringBoot/images",
+    "SpringBoot/images/springbootRESTAPI2.png",
+    "CN"
+  ]
+}

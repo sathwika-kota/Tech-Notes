@@ -1,0 +1,59 @@
+/* CONCEPT - Blue */
+.callout[data-callout="concept"] {
+    --callout-color: 137, 180, 250;
+    --callout-icon: lucide-book-open;
+}
+
+/* IMPORTANT - Red */
+.callout[data-callout="important"] {
+    --callout-color: 235, 80, 80;
+    --callout-icon: lucide-alert-circle;
+}
+
+/* EXAMPLE - Purple */
+.callout[data-callout="example"] {
+    --callout-color: 203, 166, 247;
+    --callout-icon: lucide-heart;
+}
+
+/* TIP - Green */
+.callout[data-callout="tip"] {
+    --callout-color: 166, 227, 161;
+    --callout-icon: lucide-sparkles;
+}
+
+/* WARNING - Orange */
+.callout[data-callout="warning"] {
+    --callout-color: 250, 179, 135;
+    --callout-icon: lucide-alert-triangle;
+}
+
+/* QUESTION - Yellow */
+.callout[data-callout="question"] {
+    --callout-color: 249, 226, 175;
+    --callout-icon: lucide-circle-help;
+}
+
+/* SUMMARY - Teal */
+.callout[data-callout="summary"] {
+    --callout-color: 148, 226, 213;
+    --callout-icon: lucide-list-check;
+}
+
+/* PEACH */
+.callout[data-callout="peach"] {
+    --callout-color: 250, 179, 135;
+    --callout-icon: lucide-book-open;
+}
+
+/* LAVENDER */
+.callout[data-callout="lavender"] {
+    --callout-color: 180, 190, 254;
+    --callout-icon: lucide-book-open;
+}
+
+/* ROSE */
+.callout[data-callout="rose"] {
+    --callout-color: 242, 143, 173;
+    --callout-icon:lucide-book-open ;
+}

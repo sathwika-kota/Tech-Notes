@@ -1,0 +1,27 @@
+{
+  "palette": {
+    "seed": 0,
+    "selected": "adaptive-soft",
+    "custom": "e12729-f37324-f8cc1b-72b043-007f4e"
+  },
+  "mixColors": true,
+  "transition": true,
+  "accessibility": {
+    "highTextContrast": false
+  },
+  "knownTags": {
+    "emotionalstrength": 1,
+    "excalidraw": 2,
+    "growthmindset": 3,
+    "healingjourney": 4,
+    "innerhealing": 5,
+    "lifestruggles": 6,
+    "motivationdaily": 7,
+    "quietstrength": 8,
+    "selfgrowth": 9,
+    "strongermind": 10,
+    "survivor": 11
+  },
+  "tagColors": {},
+  "_version": 4
+}

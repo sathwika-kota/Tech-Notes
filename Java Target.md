@@ -1,0 +1,20 @@
+- microservices
+- kafka
+- spring boot 
+- spring Framework
+- java 17
+- spring MVC
+- oracle and Adv SQL
+- kubernetes , Docker
+- spring Boot Hibernate
+- rest ApI
+- Junit . selemium technologies
+- jdbc , Servlets , Jsp
+- Rest ApI's
+- sonar Qube ( for code quality & security checks)
+- AWS certificationz
+- LLM
+- Spring AI
+- RAG
+- Vector Databases
+- AI Agents

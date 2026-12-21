@@ -1,0 +1,14 @@
+- OSI model is the reference model .
+- OSI model is  a Layered system (7) .
+- explains how cmp communicate irrespective of operating system .
+- TCP/IP is  based on OSI model . 
+- cmp = desktop/ server/ laptop / smartwatch i.e any device which can send & receive data .
+- cmp -> internet -> Server
+- cmp -> router -> Server
+- ![[osi.png]]
+- switch  layer 2 or layer 3 .
+- Router layer 3 device .
+- Bridge Layer 2.
+- Hub Layer 1 .
+- Repeater layer 1 .
+- 

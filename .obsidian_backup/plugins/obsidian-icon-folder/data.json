@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiInstagram",
+      "FabPython",
+      "🧷",
+      "FabLinux",
+      "FabJs"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "1000 javaNotes": "LiCode2",
+  "999 Templates": "LiBookTemplate",
+  "999 AmericanAccentTips": "IbGlobe",
+  "Aptitude": "LiPencil",
+  "Dairy": "RaBook",
+  "Ideas": "FarLightbulb",
+  "RajShamaniPodcasts": "LiAlarmCheck",
+  "css": {
+    "iconName": "FabCss3",
+    "iconColor": "#507ce2"
+  },
+  "js": {
+    "iconName": "FabJs",
+    "iconColor": "#fbf650"
+  },
+  "linuxConfig's": "FabLinux",
+  "prompts": "🧷",
+  "Python": "FabPython",
+  "inquisitive": "LiInstagram"
+}

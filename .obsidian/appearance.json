@@ -1,0 +1,8 @@
+{
+  "cssTheme": "Obsidian gruvbox",
+  "theme": "moonstone",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "custom-callouts"
+  ]
+}
